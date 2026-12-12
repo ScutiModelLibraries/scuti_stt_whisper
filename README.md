@@ -8,7 +8,7 @@ inference time; call `download()` once to fetch them from Hugging Face.
 ## Install
 
 ```bash
-uv add "scuti-stt-whisper @ git+https://github.com/ScutiModelServices/STT_Whisper_Model.git"
+uv add "scuti-stt-whisper @ git+https://github.com/ModelLibraries/scuti_stt_whisper.git"
 ```
 
 ## Example
